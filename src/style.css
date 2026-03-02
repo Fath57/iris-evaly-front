@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@variant dark (&:is(.dark, .dark *));
+
+@theme {
+  --color-iris-primary: #f9b104;
+  --color-iris-dark: #000000;
+  --color-iris-light: #ffffff;
+}
+
+body {
+  @apply bg-white text-iris-dark antialiased;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+.transition-smooth {
+  transition: all 0.3s ease-in-out;
+}
+
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}
